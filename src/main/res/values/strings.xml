@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Lab3_ClassicUI</string>
+    <string name="reg_title">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_fio">ФИО</string>
+    <string name="hint_date">Дата рождения (ДД.ММ.ГГГГ)</string>
+    <string name="radio_male">Мужской</string>
+    <string name="radio_female">Женский</string>
+    <string name="btn_select_avatar">Выбрать аватар</string>
+    <string name="list_title">Список пользователей</string>
+    <string name="btn_add_user">Добавить пользователя</string>
+    <string name="avatar_desc">Аватар пользователя</string>
+</resources>
