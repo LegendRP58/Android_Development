@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reg_title"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText android:id="@+id/editLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_login" />
+    <EditText android:id="@+id/editPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_password" android:inputType="textPassword" />
+    <EditText android:id="@+id/editFio" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_fio" />
+    <EditText android:id="@+id/editDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_date" android:inputType="date" />
+
+    <!-- Выбор пола -->
+    <RadioGroup
+        android:id="@+id/radioGroupGender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+        <RadioButton android:id="@+id/radioMale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/radio_male" />
+        <RadioButton android:id="@+id/radioFemale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/radio_female" />
+    </RadioGroup>
+
+    <!-- Аватар -->
+    <ImageView
+        android:id="@+id/imageAvatar"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/avatar_1"
+        android:contentDescription="Аватар пользователя"
+        android:background="#DDDDDD"/>
+
+    <Button
+        android:id="@+id/btnSelectAvatar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/btn_select_avatar" />
+
+</LinearLayout>
