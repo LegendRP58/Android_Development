@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Lab_4</string>
+
+    <string name="reg_title">Регистрация</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_fio">ФИО</string>
+    <string name="hint_date">Дата рождения (ДД.ММ.ГГГГ)</string>
+    <string name="radio_male">Мужской</string>
+    <string name="radio_female">Женский</string>
+    <string name="btn_select_avatar">Выбрать аватар</string>
+    <string name="list_title">Список пользователей</string>
+    <string name="btn_add_user">Добавить пользователя</string>
+    <string name="avatar_desc">Аватар пользователя</string>
+    <string name="welcome_title">Добро пожаловать</string>
+
+    <string name="btn_login">Вход</string>
+    <string name="btn_register">Регистрация</string>
+    <string name="btn_exit">Выход</string>
+
+    <string name="hint_name">Имя</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_age">Возраст</string>
+    <string name="btn_submit">Зарегистрироваться</string>
+    <string name="btn_back_to_menu">Зарегистрироваться</string>
+
+    <string name="menu_title">Главное меню</string>
+    <string name="btn_start">Старт</string>
+    <string name="btn_profile">Профиль</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="btn_report">Сообщить о проблеме</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="theme_switch">Тёмная тема</string>
+
+    <string name="profile_title">Профиль</string>
+    <string name="title_activity_menu">MenuActivity</string>
+    <string name="title_activity_profile">ProfileActivity</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+    <string name="title_activity_welcome">WelcomeActivity</string>
+</resources>
